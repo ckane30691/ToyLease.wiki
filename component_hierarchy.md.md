@@ -1,12 +1,10 @@
 # React Component Hierarchy
 
-### Functional Component Hierarchy
-
-##### Session
+### Session
   * SessionFormContainer
   * SessionForm
 
-##### Toys
+### Toys
   * ToyFormContainer
   * ToyForm
   * ToyIndexContainer
@@ -15,7 +13,7 @@
   * ToyShowContainer
   * ToyShow [Note: This component will render the LeasingFormContainer]
 
-#### Leasings
+### Leasings
   * LeasingFormContainer
   * LeasingForm
   * LeasingIndexContainer
