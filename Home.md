@@ -8,7 +8,7 @@
 
 [MVP List](mvp-list.md)
 
-[Wireframes](wireframes.md)
+Wireframes [Please see README.md]
 
 [Component Hierarchy](component_hierarchy.md)
 
